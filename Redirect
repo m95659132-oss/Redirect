@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    setTimeout(function(){
+      window.location.href = "https://t.co/W4mFJ4A8yH";
+    }, 5000);
+  </script>
+</head>
+<body>
+  <p>Please wait, redirecting...</p>
+</body>
+</html>
